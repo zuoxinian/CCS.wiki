@@ -19,3 +19,4 @@ References on the CCS are listed in below in terms of their categories.
 ## Reviews
 * Zuo XN, Xing XX. [Test-retest reliabilities of resting-state FMRI measurements in human brain functional connectomics](http://www.sciencedirect.com/science/article/pii/S0149763414001262): A systems neuroscience perspective. Neurosci Biobehav Rev. 2014; 45:100-118.
 * Jiang L, Zuo XN. [Regional homogeneity](http://nro.sagepub.com/content/22/5/486): A multi-modal, multi-scale neuroimaging marker of the human connectome. The Neuroscientist. 2016; 22(5): 486-505.
+* Zuo XN, Xu T, Milham MP. [Harnessing reliability for neuroscience research](http://www.nature.com.psych.remotexs.cn/articles/s41562-019-0655-x). Nature Human Behaviour. 2019; 3: 768-771.
